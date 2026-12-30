@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WOLFPACK INFORMATION TECHNOLOGY CONSULTANCY - L.L.C - S.P.C | Abu Dhabi, UAE</title>
+  <meta name="description" content="Official corporate portal of WOLFPACK INFORMATION TECHNOLOGY CONSULTANCY - L.L.C - S.P.C (Abu Dhabi, UAE). Enterprise IT Consultation, AI Workflow Automation, GulfTender Radar, and PricePulse B2B SaaS." />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-elevated: #172033;
+      --border: #24324b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --subtle: #94a3b8;
+      --accent: #38bdf8;
+      --accent-strong: #0284c7;
+      --gold: #fbbf24;
+      --emerald: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+    /* Top Legal Bar */
+    .topbar {
+      background: #070b14;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      padding: 10px 0;
+    }
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .badge-uae {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(52, 211, 153, 0.12);
+      color: var(--emerald);
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 12px;
+    }
+
+    /* Navigation */
+    header {
+      background: rgba(11, 17, 32, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      flex-direction: column;
+    }
+    .brand-title {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: #ffffff;
+    }
+    .brand-sub {
+      font-size: 12px;
+      color: var(--subtle);
+    }
+    nav {
+      display: flex;
+      gap: 22px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 500;
+    }
+    nav a:hover { color: #ffffff; text-decoration: none; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      transition: background 0.15s ease, border-color 0.15s ease;
+      text-decoration: none !important;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--accent-strong);
+      color: #ffffff !important;
+      border: 1px solid #38bdf8;
+    }
+    .btn-primary:hover { background: #0369a1; }
+    .btn-secondary {
+      background: var(--surface-elevated);
+      color: var(--text) !important;
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { border-color: var(--accent); }
+
+    /* Hero */
+    .hero {
+      padding: 72px 0 60px;
+      border-bottom: 1px solid var(--border);
+      background: radial-gradient(circle at top right, rgba(2, 132, 199, 0.18), transparent 55%);
+    }
+    .eyebrow {
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 4.2vw, 44px);
+      line-height: 1.2;
+      font-weight: 800;
+      margin-bottom: 18px;
+      max-width: 880px;
+    }
+    .hero p {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 780px;
+      margin-bottom: 28px;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+    }
+    .entity-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .entity-item span {
+      display: block;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--subtle);
+      margin-bottom: 4px;
+    }
+    .entity-item strong {
+      font-size: 14px;
+      color: #ffffff;
+    }
+
+    /* Sections */
+    section { padding: 64px 0; border-bottom: 1px solid var(--border); }
+    .section-head { margin-bottom: 36px; }
+    .section-head h2 { font-size: 28px; font-weight: 800; margin-bottom: 10px; }
+    .section-head p { color: var(--muted); max-width: 720px; font-size: 16px; }
+
+    /* Cards Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 10px;
+    }
+    .card h3 { font-size: 21px; margin-bottom: 10px; color: #ffffff; }
+    .price-box {
+      margin: 14px 0 18px;
+      padding: 12px 14px;
+      background: var(--surface-elevated);
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .price-amount { font-size: 22px; font-weight: 800; color: var(--emerald); }
+    .price-note { font-size: 12px; color: var(--subtle); display: block; margin-top: 2px; }
+    .card p { color: var(--muted); font-size: 14.5px; margin-bottom: 16px; }
+    .feature-list { list-style: none; margin-bottom: 24px; }
+    .feature-list li {
+      font-size: 14px;
+      color: var(--muted);
+      padding: 5px 0;
+      border-bottom: 1px solid rgba(36, 50, 75, 0.5);
+    }
+    .feature-list li::before {
+      content: "✓ ";
+      color: var(--emerald);
+      font-weight: 700;
+    }
+    .card-actions { display: flex; flex-direction: column; gap: 10px; margin-top: auto; }
+
+    /* Policies Grid */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 20px;
+    }
+    .policy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .policy-card h3 { font-size: 17px; margin-bottom: 10px; color: #ffffff; }
+    .policy-card p { font-size: 14px; color: var(--muted); margin-bottom: 8px; }
+
+    /* Contact Box */
+    .contact-box {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+    .contact-box h3 { font-size: 18px; margin-bottom: 8px; }
+    .contact-box p { font-size: 14.5px; color: var(--muted); }
+
+    footer {
+      padding: 36px 0;
+      background: #070b14;
+      color: var(--subtle);
+      font-size: 13px;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div>Legal Entity: <strong>WOLFPACK INFORMATION TECHNOLOGY CONSULTANCY - L.L.C - S.P.C</strong></div>
+      <div class="badge-uae">UAE Mainland Licensed · Abu Dhabi (ADDED)</div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav-inner">
+      <div class="brand">
+        <span class="brand-title">WOLFPACK INFORMATION TECHNOLOGY CONSULTANCY - L.L.C - S.P.C</span>
+        <span class="brand-sub">Information Technology Consultation &amp; B2B SaaS · Abu Dhabi, UAE</span>
+      </div>
+      <nav>
+        <a href="#services">Services &amp; SaaS Pricing</a>
+        <a href="#policies">Refund &amp; Terms</a>
+        <a href="#contact">Contact &amp; Support</a>
+        <a class="btn btn-primary" href="mailto:haejongwing@gmail.com?subject=Business%20Inquiry%20-%20WOLFPACK%20IT%20CONSULTANCY">Contact Sales</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">Abu Dhabi Information Technology Consultancy &amp; Software</div>
+        <h1>Enterprise IT Architecture, AI Automation &amp; B2B Intelligence Software</h1>
+        <p>
+          <strong>WOLFPACK INFORMATION TECHNOLOGY CONSULTANCY - L.L.C - S.P.C</strong> delivers deterministic software engineering, cloud automation consulting, and subscription B2B intelligence tools from Abu Dhabi, United Arab Emirates.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">View Solutions &amp; AED Pricing</a>
+          <a class="btn btn-secondary" href="#policies">Review Terms, Delivery &amp; Refund Policy</a>
+        </div>
+
+        <div class="entity-strip">
+          <div class="entity-item">
+            <span>Registered Legal Name</span>
+            <strong>WOLFPACK INFORMATION TECHNOLOGY CONSULTANCY - L.L.C - S.P.C</strong>
+          </div>
+          <div class="entity-item">
+            <span>Primary Business Activity</span>
+            <strong>Information Technology Consultation</strong>
+          </div>
+          <div class="entity-item">
+            <span>Registered Head Office</span>
+            <strong>Office 161, M6, Ar Raha 8 St, Mussafah, Abu Dhabi, UAE</strong>
+          </div>
+          <div class="entity-item">
+            <span>Settlement Currency &amp; Billing</span>
+            <strong>UAE Dirham (AED) via Stripe Secure Checkout</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Products, Subscriptions &amp; IT Consulting Services</h2>
+          <p>Transparent pricing in United Arab Emirates Dirhams (AED). All software subscriptions and consulting deliverables are fulfilled digitally.</p>
+        </div>
+
+        <div class="grid-3">
+          <!-- Card 1: IT Consultancy -->
+          <article class="card">
+            <div>
+              <span class="card-tag">Core Advisory · B2B</span>
+              <h3>Enterprise IT &amp; AI Systems Consultation</h3>
+              <div class="price-box">
+                <span class="price-amount">Custom SoW (AED)</span>
+                <span class="price-note">Billed via official Stripe Invoice per project milestone</span>
+              </div>
+              <p>
+                Architecture design, workflow automation, cloud infrastructure optimization, and Model Context Protocol (MCP) enterprise integration for UAE and global clients.
+              </p>
+              <ul class="feature-list">
+                <li>IT architecture &amp; digital transformation advisory</li>
+                <li>Deterministic data pipeline &amp; API integration</li>
+                <li>Automated B2B workflow &amp; compliance engineering</li>
+                <li>Dedicated technical documentation &amp; handover</li>
+              </ul>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="mailto:haejongwing@gmail.com?subject=Request%20IT%20Consultation%20Quote%20(AED)">Request Consultation &amp; Quote</a>
+            </div>
+          </article>
+
+          <!-- Card 2: GulfTender Radar -->
+          <article class="card">
+            <div>
+              <span class="card-tag">B2B SaaS Subscription · GCC</span>
+              <h3>GulfTender Radar — GCC Bid-Desk Pro</h3>
+              <div class="price-box">
+                <span class="price-amount">180.00 AED / month</span>
+                <span class="price-note">Recurring monthly subscription · Exclusive of applicable tax</span>
+              </div>
+              <p>
+                Automated UAE &amp; GCC public procurement readiness analyzer covering Abu Dhabi, Dubai, UAE Federal, and MENA multilateral tender feeds.
+              </p>
+              <ul class="feature-list">
+                <li>Normalized GCC &amp; World Bank MENA tender tracking</li>
+                <li>UAE 2–5% Bid-Bond capital lock estimation</li>
+                <li>MoIAT In-Country Value (ICV) Go/No-Go scoring</li>
+                <li>Instant digital access via Web UI &amp; MCP Server</li>
+              </ul>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="mailto:haejongwing@gmail.com?subject=Subscribe%20-%20GulfTender%20Radar%20Pro%20(180%20AED%2Fmonth)">Subscribe / Request Pro Access</a>
+              <a class="btn btn-secondary" href="https://github.com/Foxtrot425/gulftender-radar-mcp" target="_blank" rel="noopener">View Technical Documentation</a>
+            </div>
+          </article>
+
+          <!-- Card 3: PricePulse -->
+          <article class="card">
+            <div>
+              <span class="card-tag">B2B SaaS Subscription · Global</span>
+              <h3>PricePulse — SaaS Pricing Intelligence</h3>
+              <div class="price-box">
+                <span class="price-amount">106.50 AED / month</span>
+                <span class="price-note">Pro Plan · Scale Team Plan available at 290.13 AED / month</span>
+              </div>
+              <p>
+                Automated competitor SaaS pricing page watchdog that detects silent tier shifts, paywall changes, and generates structured RevOps sales battlecards.
+              </p>
+              <ul class="feature-list">
+                <li>Deterministic B2B pricing &amp; tier diff detection</li>
+                <li>Persistent watchlist vault &amp; change history</li>
+                <li>Automated RevOps battlecards &amp; Slack digests</li>
+                <li>Instant digital deployment via Web &amp; MCP CLI</li>
+              </ul>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="mailto:haejongwing@gmail.com?subject=Subscribe%20-%20PricePulse%20B2B%20Plan%20(AED)">Subscribe / Request Pro Access</a>
+              <a class="btn btn-secondary" href="https://github.com/Foxtrot425/pricepulse-b2b-mcp" target="_blank" rel="noopener">View Technical Documentation</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="policies">
+      <div class="container">
+        <div class="section-head">
+          <h2>Customer Policies, Terms of Service &amp; Compliance</h2>
+          <p>Clear commercial terms for all digital subscriptions and IT consulting engagements operated by WOLFPACK INFORMATION TECHNOLOGY CONSULTANCY - L.L.C - S.P.C.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="policy-card">
+            <h3>1. Subscription Cancellation Policy</h3>
+            <p>
+              Monthly SaaS subscriptions renew automatically every month in AED unless cancelled prior to the renewal date. Customers may cancel at any time with <strong>zero cancellation fees</strong> via the Stripe Customer Portal link on their invoice or by emailing <a href="mailto:haejongwing@gmail.com">haejongwing@gmail.com</a>. Service remains active through the end of the paid billing cycle.
+            </p>
+          </div>
+
+          <div class="policy-card">
+            <h3>2. Refund &amp; Dispute Resolution Policy</h3>
+            <p>
+              If a subscribed software product experiences a verified technical defect that prevents core usage and cannot be resolved by our engineering support, customers may request a full refund within <strong>7 calendar days</strong> of the initial charge. IT consulting fees are governed by the signed Statement of Work (SoW). Approved refunds are credited back to the original payment method within 5–10 business days.
+            </p>
+          </div>
+
+          <div class="policy-card">
+            <h3>3. Digital Delivery &amp; Fulfillment Policy</h3>
+            <p>
+              All software subscriptions, API/MCP credentials, and IT consultancy deliverables are delivered <strong>100% electronically</strong> immediately upon payment confirmation or per agreed project milestones. No physical goods are shipped.
+            </p>
+          </div>
+
+          <div class="policy-card">
+            <h3>4. Governing Law, Privacy &amp; Payment Security</h3>
+            <p>
+              All card transactions are processed securely via <strong>Stripe (PCI-DSS Level 1 certified)</strong>; we never store raw card details. Operations comply with the UAE Personal Data Protection Law (Federal Decree-Law No. 45 of 2021), the laws of Abu Dhabi and the UAE, and applicable international export/sanctions regulations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head">
+          <h2>Customer Support &amp; Corporate Contact</h2>
+          <p>For sales inquiries, billing support, cancellations, or technical assistance, reach our Abu Dhabi office directly.</p>
+        </div>
+
+        <div class="contact-box">
+          <div>
+            <h3>Legal Entity &amp; Head Office</h3>
+            <p><strong>WOLFPACK INFORMATION TECHNOLOGY CONSULTANCY - L.L.C - S.P.C</strong></p>
+            <p>Office 161, M6, Ar Raha 8 St, Mussafah</p>
+            <p>Abu Dhabi, United Arab Emirates</p>
+          </div>
+          <div>
+            <h3>Customer Service &amp; Billing Desk</h3>
+            <p>Email: <a href="mailto:haejongwing@gmail.com"><strong>haejongwing@gmail.com</strong></a></p>
+            <p>Business Hours: Monday – Friday, 09:00 – 18:00 GST (UTC+4)</p>
+            <p>Target Response Time: Within 1 business day</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 WOLFPACK INFORMATION TECHNOLOGY CONSULTANCY - L.L.C - S.P.C. All rights reserved.</div>
+      <div>Abu Dhabi Mainland (ADDED) · Mussafah, Abu Dhabi, United Arab Emirates</div>
+    </div>
+  </footer>
+</body>
+</html>
