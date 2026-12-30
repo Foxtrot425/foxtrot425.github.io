@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Wolfpack — WOLFPACK INFORMATION TECHNOLOGY CONSULTANCY - L.L.C - S.P.C (Abu Dhabi, UAE)</title>
   <meta name="description" content="Official corporate portal of WOLFPACK INFORMATION TECHNOLOGY CONSULTANCY - L.L.C - S.P.C (Abu Dhabi, UAE). Enterprise IT Consultation, GulfTender Radar (180.00 AED/mo), and PricePulse B2B Intelligence (106.50 AED/mo)." />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
   <style>
     :root {
       --apple-white: #ffffff;
@@ -65,16 +67,23 @@
     .nav-brand {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 9px;
       color: #f5f5f7 !important;
-      font-size: 13px;
+      font-size: 14px;
       font-weight: 600;
-      letter-spacing: -0.01em;
+      letter-spacing: -0.015em;
       text-decoration: none !important;
-      opacity: 0.92;
-      transition: opacity 0.2s ease;
+      opacity: 0.9;
+      transition: opacity 0.2s ease, transform 0.2s ease;
     }
     .nav-brand:hover { opacity: 1; }
+    .nav-brand-logo {
+      height: 27px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+      filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.35));
+    }
     .nav-links {
       display: flex;
       align-items: center;
@@ -690,9 +699,7 @@
   <nav class="global-nav" aria-label="Global">
     <div class="global-nav-inner">
       <a href="#" class="nav-brand" aria-label="Wolfpack Home">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M3 5L7.5 19L12 9.5L16.5 19L21 5" stroke="#f5f5f7" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
+        <img src="/wolfpack-mark-nav.png" alt="Wolfpack Official Logo" class="nav-brand-logo" width="20" height="27" />
         <span>Wolfpack</span>
       </a>
       <ul class="nav-links">
