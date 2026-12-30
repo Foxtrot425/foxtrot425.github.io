@@ -4,7 +4,7 @@ Official corporate website and product catalog for **WOLFPACK INFORMATION TECHNO
 
 - **Live Corporate Website**: https://foxtrot425.github.io
 - **Registered Office**: Office 161, M6, Ar Raha 8 St, Mussafah, Abu Dhabi, United Arab Emirates
-- **Customer Support & Billing**: haejongwing@gmail.com
+- **Customer Support & Billing**: together@urwolfpack.com
 
 ## Commercial Offerings (`AED`)
 1. **Enterprise IT & AI Systems Consultation** — Custom Statement of Work (`AED`)
